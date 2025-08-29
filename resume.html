@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume Template</title>
+  <link rel="stylesheet" href="resume.css">
+</head>
+<body>
+  <div class="resume">
+    <aside class="sidebar">
+      <div class="profile-pic">
+        <img src="" alt="Profile Picture" id="profileImage">
+      </div>
+      <h1 id="fullName">FULL NAME</h1>
+      <h2 id="jobTitle">JOB TITLE</h2>
+
+      <div class="contact">
+        <p id="linkedin">LinkedIn: </p>
+        <p id="email">Email: </p>
+        <p id="phone">Phone: </p>
+        <p id="website">Website: </p>
+        <p id="portfolio">Portfolio: </p>
+      </div>
+
+      <div class="skills">
+        <h3>Relevant Skills</h3>
+        <ul id="skillsList">
+
+        </ul>
+      </div>
+    </aside>
+
+    <main class="content">
+      <section class="work-experience">
+        <h3>Work Experience</h3>
+        <div id="workExperience">
+        </div>
+      </section>
+
+      <section class="education">
+        <h3>Education History</h3>
+        <div id="educationHistory">
+        </div>
+      </section>
+
+      <section class="certifications">
+        <h3>Certifications</h3>
+        <div id="certifications">
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+    const resume = JSON.parse(localStorage.getItem("resume"));
+
+    if (resume) {
+        // Basic Info
+        document.getElementById("fullName").textContent = resume.fullName || "FULL NAME";
+        document.getElementById("jobtitle").textContent = resume.title || "JOB TITLE";
+        document.getElementById("email").textContent = resume.email ? "Email: " + resume.email : "";
+        document.getElementById("phone").textContent = resume.phone ? "Phone: " + resume.phone : "";
+        document.getElementById("linkedin").textContent = resume.linkedln ? "LinkedIn: " + resume.linkedln : "";
+        document.getElementById("portfolio").textContent = resume.portfolio ? "Portfolio: " + resume.portfolio : "";
+        document.getElementById("website").textContent = resume.website ? "Website: " + resume.website : "";
+
+        // Education
+        document.getElementById("educationHistory").innerHTML = resume.education 
+            ? `<p>${resume.education}</p>` 
+            : "<p>No education details provided</p>";
+
+        // Work Experience
+        document.getElementById("workExperience").innerHTML = resume.experience 
+            ? `<p>${resume.experience}</p>` 
+            : "<p>No experience added</p>";
+
+        // Skills
+        document.getElementById("skillsList").innerHTML = resume.skills 
+            ? resume.skills.split(",").map(skill => `<li>${skill.trim()}</li>`).join("")
+            : "<li>No skills listed</li>";
+
+        // Certificates
+        document.getElementById("certifications").innerHTML = resume.certificate 
+            ? `<p>${resume.certificate}</p>` 
+            : "<p>No certifications added</p>";
+
+        // Profile Image
+        if (resume.profileImage) {
+            document.getElementById("profileImage").src = resume.profileImage;
+        } else {
+            document.getElementById("profileImage").style.display = "none";
+        }
+    }
+
+   
+});
+</script>
+
+
+
+</html>

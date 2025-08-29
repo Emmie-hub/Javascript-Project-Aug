@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume Builder Website</title>
+    <link rel="stylesheet" href="project.css">
+</head>
+<body>
+    <nav class="navbar">
+        <h3 class="nav-logo">Resume <span>Builder</span></h3>
+        <div class="links">
+            <a href="">Products</a>
+            <a href="">Solutions</a>
+            <a href="">Resources</a>
+            <a href="">Pricing</a>
+
+            <a class="login"  href="">Register</a>
+            <button>Get Started</button>
+        </div>
+    </nav>
+
+    <header class="title">
+        <h1 class="logo">Build a Resume Create Your Future</h1>
+        <p>Create your professional resume you've always dreamed of step by step, quickly and easily.</p>
+        <button onclick="showPage('signupPage')">Get Started</button>
+    </header>
+    <nav>
+        <!-- <div class="logo">Resume Builder</div>1    AUYTZ -->
+        <ul>
+            <li><a href="#" onclick="showPage('homePage')">Home</a></li>
+            <li><a href="#" onclick="showPage('signupPage')">Sign Up</a></li>
+            <li><a href="#" onclick="showPage('loginPage')">Log In</a></li>
+            <li><a href="#" onclick="showPage('resumePage')">Build Resume</a></li>
+            <li><a href="#" onclick="showPage('savedPage')">Saved Resume</a></li>
+            <li><a href="#" onclick="showPage('contactPage')">Contact Us</a></li>
+            <li><a href="#" onclick="showPage('referencePage')">Reference</a></li>
+        </ul>
+    </nav>
+    <div class="hero-section">
+
+        <section id="homePage" class="page">
+        
+           
+        </section>
+    
+        <section id="signupPage" style="display: none;">
+            <h2>Creat a New Account</h2>
+            <form action="#" id="signupForm">
+                <label for="signupName">Full Name:</label>
+                <input type="text" id="signupName" required><br><br>
+
+                <label for="signupEmail">Email Address:</label>
+                <input type="email" id="signupEmail" required><br><br>
+
+                <label for="signupPassword">Password:</label>
+                <input type="password" id="signupPassword" required><br><br>
+
+                <label for="signupConfirmPassword">Confirm Password:</label>
+                <input type="password" id="signupConfirmPassword" required><br><br>
+
+                <button type="submit">Create Account</button>
+            </form>
+        </section>
+
+        <section id="loginPage">
+            <h2>Log In</h2>
+            <form action="#" id="loginForm">
+                <label for="loginEmail">Email Adress:</label>
+                <input type="email" id="loginEmail" required><br><br>
+
+                <label for="loginPassword">Password:</label>
+                <input type="password" id="loginPassword" required><br><br>
+                
+                <button type="submit">Log In</button>
+            </form>
+        </section>
+
+        <section id="resumePage">
+            <h2>Build Your Resume</h2>
+            <form action="#" id="resumePage">
+                <label for="fullName">Full Name:</label>
+                <input type="text" id="fullName" required><br><br>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" required><br><br>
+                
+                <label for="phone">Phone Number:</label>
+                <input type="text" id="phone" required><br><br>
+                
+                <label for="education">Education:</label>
+                <input type="text" id="education" required><br><br>
+
+                <label for="experience">Work Experience:</label>
+                <textarea name="#" id="experience" required></textarea><br><br>
+                
+                <label for="skills">Skills</label>
+                <textarea name="#" id="skills" required></textarea><br><br>
+
+                <button type="submit">Save Response</button>
+            </form>
+        </section>
+
+        <section id="savedPage">
+            <h2>Your Saved Resume</h2>
+            <div class="resumeOutput"></div>
+            <button onclick="showPage('resumePage')">Edit Resume</button>
+        </section>
+
+        <section id="contactPage">
+            <h2>Contact Us</h2>
+            <form action="#" id="contactForm">
+                <label for="contactName">Your Name:</label>
+                <input type="text" id="contactName" required><br><br>
+
+                <label for="contactEmail">Your Email:</label>
+                <input type="email" id="contactEmail" required><br><br>
+
+                <label for="contactMessage">Message:</label>
+                <textarea name="#" id="contactMessage" required></textarea><br><br>
+
+                <button type="submit">Send Message</button>
+            </form>
+        </section>
+        
+        <section id="referencePage">
+            <h2>References</h2>
+            <p>You can list people who can recommend you professionally:</p>
+            <form action="#">
+                <label for="refName">Reference Name:</label>
+                <input type="text" id="refName"><br><br>
+
+                <label for="refContact">Contact Info:</label>
+                <input type="text" id="refContact"><br><br>
+
+                <button type="submit">Add Reference</button>
+            </form>
+        </section>
+    </div>
+    
+   <div class="resume-container">
+        <div class="hero">
+            <h1>Build Your Dream Resume</h1>
+            <p>Welcome to Resume Builder, your one-stop solution for creating, editing professional resumes without stress. Our tools are designed to make your resume application easier and to also guide you in writing, organizing and saving your resume so you can focus on applying for your dream job. </p>
+        </div>
+
+        <div class="resumes">
+            <img src="purple-resume.jpeg" alt="Resume Builder Banner">
+            <img src="blue-resume.jpeg" alt="Resume Builder Banner">
+            <img src="gold-resume.jpeg" alt="Resume Builder Banner">
+        </div>
+   </div>
+
+    <footer>
+        <p>2025 Resume Builder Designed by Emmie All Rights Reserved</p>
+    </footer>
+
+
+    <script src="project.js"></script>
+</body>
+</html>

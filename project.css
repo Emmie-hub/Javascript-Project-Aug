@@ -1,0 +1,207 @@
+body{
+    font-family: 'Times New Roman', Times, serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient( to bottom, #fdc7f2, #fadff5, #f9ebf6);
+    color: #333;
+}
+
+section {
+    display: none;
+    padding: 20px;
+    max-width: 700px;
+    margin: auto;
+}
+
+#homePage{
+    display: block;
+}
+
+h1, h2{
+    color: #1a3d7c;
+}
+/* 
+p{
+    color: whitesmoke;
+    line-height: 1.6;
+} */
+
+.navbar{
+    display: flex;
+    align-items: center;
+}
+
+.nav-logo{
+    padding-left: 20px;
+}
+.logo{
+    font-size: 60px;
+    width: 45%;
+    margin: auto;
+}
+
+.links{
+    padding-left: 50px;
+}
+
+.links a{
+    color: black;
+    text-decoration: none;
+    padding: 8px;
+}
+
+.links .login{
+    padding-left: 520px;
+}
+
+.hero{
+    text-align: center;
+}
+
+.hero p{
+    width: 600px;
+    margin: auto;
+    /* text-align: center; */
+}
+
+.hero button{
+    padding: 12px 24px;
+    font-size: 1.1em;
+    background-color: #1a3d7c;
+    color: white;
+    border: none;
+}
+
+nav ul{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+nav ul li a{
+    color: white;
+    text-decoration: none;
+    padding: 8px 14px;
+    font-weight: bold;
+    border-radius: 6px;
+    transition: background 0.3s;
+}
+
+nav ul li a{
+    background-color: #f4a9c4;
+    color: #1a3d7c;
+}
+
+header{
+    padding: 40px 20px;
+}
+
+
+
+
+.title{
+    text-align: center;
+}
+
+.resume-container{
+    background-color: white;
+    width: 80%;
+    margin: 50px auto;
+    padding: 40px;
+}
+
+.resumes{
+    display: flex;
+    justify-content: space-evenly;
+    width: 90%;
+    margin: auto;
+}
+
+.resumes img{
+    padding-top: 40px;
+    width: 250px;
+    border-radius: 10px;
+}
+
+/* .hero-section{
+    background-color: burlywood;
+    width: 80%;
+    margin: auto;
+    border-radius: 20px;
+} */
+
+button{
+    padding: 12px 24px;
+    background-color: #1a3d7c;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+header button:hover{
+    background-color: #333;
+}
+
+form{
+    max-width: 400px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0px 2px 5px rgba(0, 0, 0, 1);
+    text-align: left;
+}
+
+form label{
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+nav h2{
+    padding: 8px 14px;
+    font-size: 45px;
+}
+
+form input, form textarea{
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 14px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+form button{
+    background-color: #1a3d7c;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+form button{
+    background-color: #333;
+}
+
+section {
+    text-align: center;
+}
+
+.resumeOutput{
+    text-align: left;
+    background-color: white;
+    width: 60%;
+    margin: auto;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+footer{
+    text-align: center;
+}
